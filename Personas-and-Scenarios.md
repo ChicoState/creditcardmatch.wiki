@@ -17,9 +17,11 @@ Goals:
 - Find cards that will give him the best travel rewards
 - Find cards that will give him the best cash back on his spending
 
+
+
 <img width="163" height="167" alt="Screenshot 2026-09-15 at 3 42 00 PM" src="https://github.com/user-attachments/assets/18039ef0-0d77-48be-8c54-7b8bdb8fcfcf" />
 
-*Sarah*
+**Sarah**
 
 42 year old mother of 3 in Chicago, Illinois
 
@@ -33,6 +35,8 @@ Goals:
 
 <img width="186" height="200" alt="Screenshot 2026-09-15 at 3 42 18 PM" src="https://github.com/user-attachments/assets/1b93ae87-5f7d-432d-ab2b-3854c504696e" />
 
+
+
 **Alex**
 
 28 year old male in Tucson, Arizona
@@ -44,6 +48,8 @@ Alex lives with his wife and dog in an apartment complex. He enjoys the outdoors
 Goals: 
 - Either have assurance of a transparent company or get trustworthy user reviews on products before he engages with them.
 - Have a simple process to compare these cards and access all the information he needs in one place
+
+
 
 <img width="242" height="248" alt="Screenshot 2026-09-15 at 3 42 38 PM" src="https://github.com/user-attachments/assets/05b0217e-be55-4740-8e7c-c291cf48b337" />
 
@@ -58,6 +64,8 @@ Loves to play football and wants to get his first credit card. He wants to buy t
 
 Goals:
 - Optimize his finances and to get the best deals on things he can.
+
+
 
 <img width="213" height="212" alt="Screenshot 2026-09-15 at 3 42 53 PM" src="https://github.com/user-attachments/assets/182b27b2-e45f-435b-bf3b-83829b67603c" />
 
