@@ -4,9 +4,9 @@
 
 ## UX Team Members
 
-* **[Alexander Stevens](!!!URL to Person A's published UX journal!!!)** - !!!List of Person A's primary contributions!!!
-* **[Rafael Wenslaff](!!!URL to Person B's published UX journal!!!)** - !!!List of Person B's primary contributions!!!
-* **[Luke Maloney](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
+* **[Alexander Stevens](https://github.com/astev423/ux-astev423)** - !!!List of Person A's primary contributions!!!
+* **[Rafael Wenslaff](https://github.com/rawenslaff/ux-rawenslaff)** - !!!List of Person B's primary contributions!!!
+* **[Luke Maloney](https://github.com/lukemaloney03/ux-lukemaloney03)** - !!!List of Person C's primary contributions!!!
 
 # User-Centered Design Artifacts
 
