@@ -82,11 +82,16 @@ Goals:
 ---
 
 # Scenarios
+
 **John is going on a vacation:**
 - It’s been a long week of work and John is going to take a weekend trip to Miami. Before he books the trip, he is wondering if he should open a new credit card to pay for the trip with. He is hoping there is some sort of sign up bonus out there that could end up getting him a discount on the flights or hotel for this trip or one of his next ones. 
 
+---
+
 **Sarah ponders her points:**
 - At the end of the year, Sarah is doing her family’s taxes and going over their spending. She notices that they have spent a lot on groceries, restaurants, and clothes. She got points from her current credit cards from all of that spending, but is wondering if she could have gotten more. 
+
+---
 
 **Daniel wants an easy way to pay for things:**
 - Daniel has been frustrated lately by paying for everything in cash. It’s tiring for him to count the individual coins he needs to pay for something. He hears that people can use cards to pay for things almost instantly. His problem is that he doesn’t know anything about how these cards work nor which of the many dozens of available cards he should get.
