@@ -21,6 +21,8 @@ Goals:
 
 <img width="163" height="167" alt="Screenshot 2026-09-15 at 3 42 00 PM" src="https://github.com/user-attachments/assets/18039ef0-0d77-48be-8c54-7b8bdb8fcfcf" />
 
+---
+
 **Sarah**
 
 42 year old mother of 3 in Chicago, Illinois
