@@ -17,11 +17,9 @@ Goals:
 - Find cards that will give him the best travel rewards
 - Find cards that will give him the best cash back on his spending
 
-
+---
 
 <img width="163" height="167" alt="Screenshot 2026-09-15 at 3 42 00 PM" src="https://github.com/user-attachments/assets/18039ef0-0d77-48be-8c54-7b8bdb8fcfcf" />
-
----
 
 **Sarah**
 
