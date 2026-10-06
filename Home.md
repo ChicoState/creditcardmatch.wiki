@@ -1,4 +1,16 @@
-Welcome to the creditcardmatch wiki!
+# CreditCardMatch
 
+!!!Brief introduction to the project and the problem it is intended to solve!!!
 
-Executive summary - on the main page, provide a concise summary of your work with bullet-point notes that provide general overview of the work completed. Focus on the “big picture” of the phase, with an emphasis on what has been learned (opposed to just what has been done). This should communicate the most important insights to any stakeholders in the organization, regardless of their specialization.
+## UX Team Members
+
+* **[!!!Person A name!!!](!!!URL to Person A's published UX journal!!!)** - !!!List of Person A's primary contributions!!!
+* **[!!!Person B name!!!](!!!URL to Person B's published UX journal!!!)** - !!!List of Person B's primary contributions!!!
+* **[!!!Person C name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
+
+# User-Centered Design Artifacts
+
+* [Personas and Scenarios](personas/)
+* [Sketches and Diagrams](sketches/)
+* [Wireframes](#) - Coming Soon
+* [Prototype](#) - Coming Soon
