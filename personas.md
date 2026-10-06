@@ -81,6 +81,8 @@ Goals:
 - Continue to save her money by being frugal
 - Get the best vacation deals possible.
 
+---
+
 ## Scenarios
 **John is going on a vacation:**
 - It’s been a long week of work and John is going to take a weekend trip to Miami. Before he books the trip, he is wondering if he should open a new credit card to pay for the trip with. He is hoping there is some sort of sign up bonus out there that could end up getting him a discount on the flights or hotel for this trip or one of his next ones. 
