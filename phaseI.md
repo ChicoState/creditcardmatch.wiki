@@ -2,7 +2,7 @@
 
 ## Introduction
 
-!!! Describe the general problem that the project is trying to solve and the focus of this interval of work !!!
+Getting a credit card is an important financial decision for almost every American. However, credit cards can be complex and choosing the right one can be overwhelming. The goal of our website, Credit Card Match, is ultimately to help users become familiar enough with credit cards so that they can confidently choose their next card and not doubt or regret their decision. For this phase of the project, we focused on analyzing our competitors and creating the rough draft for the design of our website.
 
 ## Methods
 
