@@ -33,9 +33,9 @@ Goals:
 - Find cards that are giving better rewards than her current ones
 - Find cards that give rewards for shopping, groceries, and restaurants
 
+---
+
 <img width="186" height="200" alt="Screenshot 2026-09-15 at 3 42 18 PM" src="https://github.com/user-attachments/assets/1b93ae87-5f7d-432d-ab2b-3854c504696e" />
-
-
 
 **Alex**
 
