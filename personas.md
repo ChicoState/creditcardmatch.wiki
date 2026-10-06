@@ -49,7 +49,7 @@ Goals:
 - Either have assurance of a transparent company or get trustworthy user reviews on products before he engages with them.
 - Have a simple process to compare these cards and access all the information he needs in one place
 
-
+---
 
 <img width="242" height="248" alt="Screenshot 2026-09-15 at 3 42 38 PM" src="https://github.com/user-attachments/assets/05b0217e-be55-4740-8e7c-c291cf48b337" />
 
@@ -65,7 +65,7 @@ Loves to play football and wants to get his first credit card. He wants to buy t
 Goals:
 - Optimize his finances and to get the best deals on things he can.
 
-
+---
 
 <img width="213" height="212" alt="Screenshot 2026-09-15 at 3 42 53 PM" src="https://github.com/user-attachments/assets/182b27b2-e45f-435b-bf3b-83829b67603c" />
 
