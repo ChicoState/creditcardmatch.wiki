@@ -1,6 +1,4 @@
-# Personas and Scenarios - CreditCardMatch
-
-## Personas
+# Personas
 
 <img width="154" height="157" alt="Screenshot 2026-09-15 at 3 41 38 PM" src="https://github.com/user-attachments/assets/9caf67a2-3705-410e-a507-c417afb009ad" />
 
@@ -83,7 +81,7 @@ Goals:
 
 ---
 
-## Scenarios
+# Scenarios
 **John is going on a vacation:**
 - It’s been a long week of work and John is going to take a weekend trip to Miami. Before he books the trip, he is wondering if he should open a new credit card to pay for the trip with. He is hoping there is some sort of sign up bonus out there that could end up getting him a discount on the flights or hotel for this trip or one of his next ones. 
 
