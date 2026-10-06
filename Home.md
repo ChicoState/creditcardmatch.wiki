@@ -14,3 +14,27 @@
 * [Sketches and Diagrams](sketches/)
 * [Wireframes](#) - Coming Soon
 * [Prototype](#) - Coming Soon
+
+# Phase I: Analyzing Users, Competitors, and Initial Designs
+
+**Executive Summary**
+
+!!!Put phase I Executive Summary here!!!
+
+[Full phase I report](phaseI/)
+
+# Phase II: Refining interaction and designing wireframes
+
+**Executive Summary**
+
+!!!Put phase II Executive Summary here!!!
+
+[Full phase II report](phaseII/)
+
+# Phase III: Prototypes and User Testing
+
+**Executive Summary**
+
+!!!Put phase II Executive Summary here!!!
+
+[Full phase III report](phaseIII/)
