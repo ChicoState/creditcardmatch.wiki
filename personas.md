@@ -96,8 +96,12 @@ Goals:
 **Daniel wants an easy way to pay for things:**
 - Daniel has been frustrated lately by paying for everything in cash. It’s tiring for him to count the individual coins he needs to pay for something. He hears that people can use cards to pay for things almost instantly. His problem is that he doesn’t know anything about how these cards work nor which of the many dozens of available cards he should get.
 
+---
+
 **Alex is looking for a house:**
 - Alex and his wife have been talking about buying a house, but his lack of a credit score has complicated things. He figures he has to compromise to some extent and finally apply for a credit card, but he is still skeptical of large companies and their interests. He looks for user ratings and reviews of various credit cards, but has trouble navigating through all the options. The existing skepticism surrounding credit cards and the lack of direction puts added stress on him at home and at work.
+
+---
 
 **Emily wants travel rewards:**
 - Emily has been planning her next trip to Italy for the past week. She wants to get every detail right. After selecting several points to visit, she needs to decide on which flights and hotels to stay at.	 She hears that some credit cards offer travel rewards and wants to take advantage of that. She wants to know which card to get to maximize her travel rewards for her trips to Europe and which airline companies those rewards will work with.
