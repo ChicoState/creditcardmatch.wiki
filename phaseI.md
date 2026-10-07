@@ -8,6 +8,8 @@ Getting a credit card is an important financial decision for almost every Americ
 
 !!! Describe research methods you used to discover new insights, which explains the purpose of each. Provide enough detail that someone would be able to faithfully reproduce your research. Only include research methods in here, not design documents/techniques/artifacts !!!
 
+The first research method we conducted was competitive analysis. We selected 4 sites and analyzed their strengths, weaknesses, quality level, the platforms they are on, and how much they cost. The sites we chose were Nerd Wallet, The Points Guy, Bank of America, and WalletHub. We chose these sites because they are all popular and focus heavily on finance and credit cards. Nerd Wallet in particular has a very detailed portion of their website dedicated to credit cards, so we thought this site would be our closest competitor. All sites were free and worked on web so we our analysis mainly focused on each sites strengths and weaknesses. One major weakness we found was that each site made money off their content or recommendations, which opens up opportunities for conflicts of interest. These sites were all also fairly cluttered and not focused specifically on credit cards like our site was, meaning it was more complex than it needed to be for users just interest in credit cards. Through our analysis we realized we could provide something that all these other sites couldn't, which was a minimal and conflict of interest free website designed solely to inform people on credit cards
+
 ## Findings
 
 !!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!
