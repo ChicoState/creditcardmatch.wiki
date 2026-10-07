@@ -1,6 +1,6 @@
 # CreditCardMatch
 
-Getting a credit card is an important financial decision for almost every American. However, credit cards can be complex and choosing the right one can be overwhelming. The goal of our website, Credit Card Match, is ultimately to help users become familiar enough with credit cards so that they can confidently choose their next card and not doubt or regret their decision
+Getting a credit card is an important financial decision for almost every American. However, credit cards can be complex and choosing the right one can be overwhelming. The goal of our website, Credit Card Match, is ultimately to help users become familiar enough with credit cards so that they can confidently choose their next card and not doubt or regret their decision.
 
 ## UX Team Members
 
