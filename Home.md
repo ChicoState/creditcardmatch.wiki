@@ -4,7 +4,7 @@ Getting a credit card is an important financial decision for almost every Americ
 
 ## UX Team Members
 
-* **[Alexander Stevens](https://github.com/astev423/ux-astev423)** - !!!List of Person A's primary contributions!!!
+* **[Alexander Stevens](https://github.com/astev423/ux-astev423)** - Wrote the introduction and methods sections for phase 1
 * **[Rafael Wenslaff](https://github.com/rawenslaff/ux-rawenslaff)** - !!!List of Person B's primary contributions!!!
 * **[Luke Maloney](https://github.com/lukemaloney03/ux-lukemaloney03)** - !!!List of Person C's primary contributions!!!
 
