@@ -12,11 +12,13 @@ Next, we conducted a heuristic evaluation with the following heuristics (n=11): 
 
 ## Findings
 
-!!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!
+Through our competitive analysis of NerdWallet, The Points Guy, Bank of America, and WalletHub, we found that simple interfaces and organized information were common strengths. Nerdwallet offered a broad card selection, The Points Guy provided a more focused expereince for travel rewards, and Bank of America used customer data to recommend cards. However, NerdWallet included many unrelated financial tools, The Points Guy had a narrow focus, and Bank of America only recommended its own cards. Affiliate relationships could also influence recommendations on sites such as NerdWallet and The Points Guy. These findings suggest that our users need a focused and unbiased service that recommends cards from multiple issuers based on their spending habits and goals.
+
+During our heuristic evaluation of creditcards.com, we found it scored highly in the **Match Between the System and Real World**, **Consistency and Standards**, and **Flexibility and Efficiency of Use** heuristics. The familiar star rating system and catalog style layout made the site easy for users to understand and navigate. It also presented important details such as introductory offers, annual fees, regular APRs, and recommended credit ranges in the same format across cards, while following conventions used by other credit card websites. Its filters and card comparison tool also helped users narrow down their options and compare relevant cards efficiently. However, it scored lower in the **Recognition Rather Than Recall** heuristic because its tooltips and expandable sections contained large amounts of text that could overwhelm users. All of these findings suggest that our users need a familiar and consistent interface that makes cards easy to filter and compare, while keeping detailed explanations clear and concise.
 
 ## Conclusions
 
-!!! Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights. !!!
+Credit Card Match should provide a simple questionnaire that gives unbiased, personalized card recommendations from multiple issuers based on users' spending habits and goals. Each card should present its key details in a familiar and consistent format. Additional information about each card's rewards, introductory offers, benefits, and terms within tooltips and expanded sections should be concise and easy to understand. Filters and comparison tools should help users quickly find options that fit their needs. These design recommendations should guide future work toward a focused expereience that gives new users clear guidance while allowing experienced users to compare cards efficiently.
 
 ## Caveats
 
