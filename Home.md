@@ -6,7 +6,7 @@ Getting a credit card is an important financial decision for almost every Americ
 
 * **[Alexander Stevens](https://github.com/astev423/ux-astev423)** - Wrote the introduction and methods sections for phase 1
 * **[Rafael Wenslaff](https://github.com/rawenslaff/ux-rawenslaff)** - !!!List of Person B's primary contributions!!!
-* **[Luke Maloney](https://github.com/lukemaloney03/ux-lukemaloney03)** - Wrote the findings and conclusion sections for phase 1
+* **[Luke Maloney](https://github.com/lukemaloney03/ux-lukemaloney03)** - Contributed to: Competitive Analysis, Personas and Scenarios, Heuristic Evaluation, Divergent Sketch, Design Convergence, Report (Wrote the findings and conclusion sections for phase 1).
 
 # User-Centered Design Artifacts
 
