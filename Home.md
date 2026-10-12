@@ -22,10 +22,12 @@ Getting a credit card is an important financial decision for almost every Americ
 **Credit Card Match's Goal:** 
 - Present a simple, transparent, and unbiased service for tailored credit card recommendations
 - Help users confidently select cards that align with their lifestyle and financial goals
+
 **What We Learned:**
 - Existing services provide useful comparison tools, but lack thorough filtering and often include clutter or unrelated information that complicate the process
 - Most credit card comparison services use similar layouts and presentation, suggesting a convention for navigation that is familiar to users
 - Personalized recommendations should account for overall spending habits and financial goals per user
+
 **Important Takeaways:**
 - Users need trustworthy and personalized guidance to make a confident selection
 - Design should stay minimal and UI flow should feel obvious and manageable
