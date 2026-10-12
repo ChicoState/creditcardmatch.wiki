@@ -5,7 +5,7 @@ Getting a credit card is an important financial decision for almost every Americ
 ## UX Team Members
 
 * **[Alexander Stevens](https://github.com/astev423/ux-astev423)** - Contributed to: Competitive Analysis, Personas and Scenarios, Heuristic Evaluation, Divergent Sketch, Design Convergence, Report (Wrote the introduction and methods sections for phase 1)
-* **[Rafael Wenslaff](https://github.com/rawenslaff/ux-rawenslaff)** - !!!List of Person B's primary contributions!!!
+* **[Rafael Wenslaff](https://github.com/rawenslaff/ux-rawenslaff)** - Contributed to: Competitive Analysis, Personas and Scenarios, Heuristic Evaluation, Divergent Sketch, Design Convergence, Report (Wrote the executive summary and caveats for phase 1)
 * **[Luke Maloney](https://github.com/lukemaloney03/ux-lukemaloney03)** - Contributed to: Competitive Analysis, Personas and Scenarios, Heuristic Evaluation, Divergent Sketch, Design Convergence, Report (Wrote the findings and conclusion sections for phase 1).
 
 # User-Centered Design Artifacts
@@ -19,7 +19,18 @@ Getting a credit card is an important financial decision for almost every Americ
 
 **Executive Summary**
 
-!!!Put phase I Executive Summary here!!!
+**Credit Card Match's Goal:** 
+- Present a simple, transparent, and unbiased service for tailored credit card recommendations
+- Help users confidently select cards that align with their lifestyle and financial goals
+**What We Learned:**
+- Existing services provide useful comparison tools, but lack thorough filtering and often include clutter or unrelated information that complicate the process
+- Most credit card comparison services use similar layouts and presentation, suggesting a convention for navigation that is familiar to users
+- Personalized recommendations should account for overall spending habits and financial goals per user
+**Important Takeaways:**
+- Users need trustworthy and personalized guidance to make a confident selection
+- Design should stay minimal and UI flow should feel obvious and manageable
+- Keep filtering tools and explanations should help users identify relevant information without them feeling overwhelmed
+- Ensure users understand why a credit card is right for them by explaining the reasons behind their recommendation, rather than just telling them which card to choose.
 
 [Full phase I report](phaseI/)
 
