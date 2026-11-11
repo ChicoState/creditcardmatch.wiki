@@ -1,4 +1,4 @@
-# Phase II: Refining interaction and designing wireframes
+# Phase III: Prototypes and User Testing
 
 ## Introduction 
 
