@@ -12,8 +12,8 @@ Getting a credit card is an important financial decision for almost every Americ
 
 * [Personas and Scenarios](personas/)
 * [Sketches and Diagrams](sketches/)
-* [Wireframes](#) - Coming Soon
-* [Prototype](#) - Coming Soon
+* [Wireframes](wireframes/) - Coming Soon
+* [Prototype](prototype/) - Coming Soon
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 
