@@ -6,13 +6,7 @@ The goal of our product, CreditCardMatch, is to help users find the best possibl
 
 ## Methods
 
-List each research method used during this sprint; 
-for each method describe the following: 
-which documents and/or assignments contain the specific details for replicating that method? And how many people were involved in providing data for that method?
-The other research method we did this sprint was a cognitive walkthrough performed on our wireframes by 2 other people. The testers performed the walkthroughs and posted their results on PDFs to the cognitive walkthrough slack channel
-
-
-Our research for this phase consisted solely of performing a cognitive walkthrough. To perform the walkthrough two UX students (n=2) without prior knowledge of our project read scenarios created for our John and Emily scenarios on the personas page of this wiki [Link](https://github.com/ChicoState/creditcardmatch/wiki/personas#scenarios).
+Our research for this phase consisted solely of performing a cognitive walkthrough. To perform the walkthrough two UX students (n=2) without prior knowledge of our project each read about a persona and their scenario on the [personas page of this wiki](https://github.com/ChicoState/creditcardmatch/wiki/personas#scenarios). Student 1 chose John and student 2 chose Emily. Each student imagined themselves as that persona in that scenario and then tried to resolve that scenario by using the features on our wireframe, such as clicking links to go to different pages and clicking buttons to show relevant information.
 
 ## Findings 
 
