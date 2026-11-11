@@ -6,7 +6,7 @@ The goal of our product, CreditCardMatch, is to help users find the best possibl
 
 ## Methods
 
-Lorem ipsum  
+The only research method performed during this phase was a cognitive evaluation.
 
 ## Findings 
 
