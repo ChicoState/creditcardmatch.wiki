@@ -8,7 +8,7 @@ This wireframe shows our homepage is is the first thing users see when going to 
 
 ## Survey pages
 
-These wireframes
+These wireframes are survey questions which the user can answer so the site can perform calculations to find the most relevant card for the user. On each question the user enters info and then clicks the next button to go to the next question. They also can press the previous button to edit their answer for the last question as their information is saved. After question 7 the user can submit the survey and see their responses along with a way to edit them. This information is saved so when the user goes back to the survey URL they are presented with this page. The user can see their card recommendations from their answers or take another survey from scratch if they please. Pressing see recommendations button takes the user to the card catalog with the relevant filters applied for their answers.
 
 <img width="720" height="512" alt="Survey page 01" src="https://github.com/user-attachments/assets/a870fa82-4f44-4cc0-8e20-ab9d261c9c54" />
 <img width="720" height="512" alt="Survey page 02" src="https://github.com/user-attachments/assets/dac55c40-e47f-43cd-b08d-81c96b40c817" />
