@@ -1,4 +1,4 @@
-Wireframes go here along with explanations if needed and how they connect if needed.
+Below is each wireframe for every page of our website.
 
 ## Homepage
 
