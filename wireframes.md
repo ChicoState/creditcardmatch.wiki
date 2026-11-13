@@ -21,6 +21,8 @@ These wireframes are survey questions which the user can answer so the site can 
 
 ## Card catalog page
 
+On this page users are presented with many cards that they can look at. Each card has a link to the provider, and image of the card, and information about the card. On each card there are buttons to add them to the bookmarks, owned, or compare page. The card filters can be removed by pressing the X near the top of the page and added by clicking the filter by dropdown button. Users can also search for cards directly in the search bar by entering the name or issuer of the card. Clicking the "missing a card?" link at the bottom takes users to the manual card entry page.
+
 <img width="720" height="512" alt="Catalog page" src="https://github.com/user-attachments/assets/be41da6c-7d63-4522-89a8-5c00c1a06904" />
 
 ## Bookmarked cards page
