@@ -42,10 +42,6 @@ Getting a credit card is an important financial decision for almost every Americ
 
 CreditCardMatch aims to simplify the credit card selection process by helping users find cards that align with their lifestyles and financial goals. 
 
-- **Methods**:
-	- Cognitive walkthroughs
-	- Informal feedback
-
 - **Insights**:
 	- Our wireframes provide a good foundation of the website, but some features are still missing/unclear
 		- Users need clearer guidance on website navigation
