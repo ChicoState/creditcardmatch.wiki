@@ -15,9 +15,9 @@ Wireframes go here along with explanations if needed and how they connect if nee
 <img width="720" height="512" alt="Survey page 07" src="https://github.com/user-attachments/assets/a9582f1a-2186-4b44-9615-cdfc422daea2" />
 <img width="720" height="512" alt="Survey results" src="https://github.com/user-attachments/assets/22f08480-c82d-4a1f-a60e-396058912f54" />
 
-## Learn about credit cards page
+## Credit card FAQs page
 
-<img width="720" height="512" alt="Learn More page" src="https://github.com/user-attachments/assets/a8a60faf-3eb2-4a13-9907-4493561f297f" />
+<img width="720" height="512" alt="Learn More page" src="https://github.com/user-attachments/assets/0d11bc10-4878-4072-9c07-52b1af682a72" />
 
 ## Legal info page
 
