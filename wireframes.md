@@ -2,7 +2,7 @@ Below is each wireframe for every page of our website.
 
 ## Homepage
 
-This wireframe shows our homepage it is the first thing users see when going to our base website URL. Here, and also on every other page, users can use the navbar to navigate to other parts of the site such as the survey page and the card catalog. On the navbar users can also click on the profile icon to open a dropdown with account related information and links. The buttons under popular categories take you to the card catalog page with that category selected as a filter. The survey button takes you to the survey page, and the catalog button takes you to the card catalog page. Finally the learn more about cards link takes you to the Credit card FAQs page.
+This wireframe shows our homepage and it is the first thing users see when going to our base website URL. Here, and also on every other page, users can use the navbar to navigate to other parts of the site such as the survey page and the card catalog. On the navbar users can also click on the profile icon to open a dropdown with account related information and links. The buttons under popular categories take you to the card catalog page with that category selected as a filter. The survey button takes you to the survey page, and the catalog button takes you to the card catalog page. Finally the learn more about cards link takes you to the Credit card FAQs page.
 
 <img width="720" height="512" alt="Home Page" src="https://github.com/user-attachments/assets/da846f80-59fd-46c3-9dfa-9c6cb0ab7b95" />
 
@@ -21,7 +21,7 @@ These wireframes are survey questions which the user can answer so the site can 
 
 ## Card catalog page
 
-On this page users are presented with many cards that they can look at. Each card has a link to the provider, and image of the card, and information about the card. On each card there are buttons to add them to the bookmarks, owned, or compare page. The card filters can be removed by pressing the X near the top of the page and added by clicking the filter by dropdown button. Users can also search for cards directly in the search bar by entering the name or issuer of the card. Clicking the "missing a card?" link at the bottom takes users to the manual card entry page. Clicking the "click here to compare cards" takes the user to the compare cards page.
+On this page users are presented with many cards that they can look at. Each card has a link to the provider, and image of the card, and information about the card. On each card there are buttons to add them to the bookmarks, owned, or compare page. The card filters can be removed by pressing the X near the top of the page and added by clicking the filter by dropdown button. Users can also search for cards directly in the search bar by entering the name or issuer of the card. Clicking the "missing a card?" link at the bottom takes users to the manual card entry page. Clicking the "click here to compare cards" takes the user to the compare cards page. Based on user feedback, we added images of each card, a read more icon to show more information about the card, and the link to relevant site for that card.
 
 <img width="720" height="512" alt="Catalog page" src="https://github.com/user-attachments/assets/be41da6c-7d63-4522-89a8-5c00c1a06904" />
 
