@@ -45,21 +45,31 @@ This page presents the user with lots of information about the cards the added f
 
 ## Dashboard page
 
+This page shows the best cards in each category for the user, along with an estimated savings based on their monthly spending.
+
 <img width="720" height="512" alt="Dashboard page" src="https://github.com/user-attachments/assets/94b6d188-e72d-4449-ac90-08b4d7de5b41" />
 
 ## Manual card entry page
+
+This page allows users to enter a specific card if that card is not visible on the catalog. Admins then must approve that card entry on the admin approve card entry page.
 
 <img width="720" height="512" alt="Manual card entry" src="https://github.com/user-attachments/assets/4472e9be-3357-43b3-83b3-49e5501afbd4" />
 
 ## Admin approve card entry page
 
+This page is only accessible by site admins and allows admins to review cards to potentially be added to the catalog. The edit icon allows admins to add or remove information from the card, such as its relevant categories and the rewards the card provides.
+
 <img width="720" height="512" alt="Admin card review" src="https://github.com/user-attachments/assets/fd36a035-911a-408a-9216-e3cefbd2da15" />
 
 ## Credit card FAQs page
 
+This page only contains text and provides the user with information someone unfamiliar credit cards would need to know to make an informed decision about getting one.
+
 <img width="720" height="512" alt="Learn More page" src="https://github.com/user-attachments/assets/0d11bc10-4878-4072-9c07-52b1af682a72" />
 
 ## Legal info page
+
+This page only contains text and provides the user with legal information about the site such as our sponsors.
 
 <img width="720" height="512" alt="Legal info page" src="https://github.com/user-attachments/assets/76b4adbf-e012-413b-b4ce-1a9808532953" />
 
