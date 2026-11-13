@@ -75,9 +75,13 @@ This page only contains text and provides the user with legal information about 
 
 ## Log in page
 
+Here, users can log into their account. They can reach this page if they are not signed in yet. Instead of a profile picture on the navbar it will say "Log in". On the log in page, if users don't have an account they must press the sign up button to get taken to the sign up page. If they enter the right password and username and press log in they will get signed in to their account.
+
 <img width="720" height="512" alt="Login Page" src="https://github.com/user-attachments/assets/e12fdafd-c360-47f4-a406-e035bc6be16a" />
 
 ## Sign up page
+
+Here, users can create an account. As long as their username and email are unique and their password is atleas 8 characters and 1 number they will successfully create an account and they can now log into it on the log in page.
 
 <img width="720" height="512" alt="Sign up Page" src="https://github.com/user-attachments/assets/17910678-2e95-44e2-bd21-fe73f419f340" />
 
