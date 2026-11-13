@@ -2,7 +2,7 @@
 
 ## Introduction 
 
-The goal of our product, CreditCardMatch, is to help users find the credit card most suitable for their specific lifestyle. During the [previous phase of this project](https://github.com/ChicoState/creditcardmatch/wiki/phaseI), we constructed our initial [wireframes](https://github.com/ChicoState/creditcardmatch/wiki/wireframes) based on the research we conducted and the scenarios we created. For this phase of the project, we focused on examining how users unfamiliar with our wireframes interact with them to help us adjust and finalize the wireframes for the CreditCardMatch website.
+The goal of our product, CreditCardMatch, is to help users find the credit card(s) most suitable for their lifestyle. During the [previous phase of this project](https://github.com/ChicoState/creditcardmatch/wiki/phaseI), we constructed our initial [wireframes](https://github.com/ChicoState/creditcardmatch/wiki/wireframes) based on the research we conducted and the scenarios we created. For this phase of the project, we focused on examining how users unfamiliar with our wireframes interact with them to help us adjust and finalize the wireframes for the CreditCardMatch website.
 
 ## Methods
 
