@@ -1,14 +1,14 @@
-Below is each wireframe for every page of our website.
+Below are the wireframes for each page of our website.
 
-## Homepage
+## Home Page
 
-This wireframe shows our homepage and it is the first thing users see when going to our base website URL. Here, and also on every other page, users can use the navbar to navigate to other parts of the site such as the survey page and the card catalog. On the navbar users can also click on the profile icon to open a dropdown with account related information and links. The buttons under popular categories take you to the card catalog page with that category selected as a filter. The survey button takes you to the survey page, and the catalog button takes you to the card catalog page. Finally the learn more about cards link takes you to the Credit card FAQs page.
+This wireframe shows our home page, which is the first page users see when visiting our website. Here, as well as on every other page, users can use the navbar to navigate to other parts of the site, such as the survey page or the card catalog. Users can also click on the profile icon in the navbar to open a dropdown with account-related information and links. The buttons under popular categories take users to the card catalog page with the corresponding category selected as a filter. The survey button takes users to the survey page, and the catalog button takes users to the card catalog page. Finally, the "Learn more about cards" link takes users to the Credit card FAQs page.
 
 <img width="720" height="512" alt="Home Page" src="https://github.com/user-attachments/assets/da846f80-59fd-46c3-9dfa-9c6cb0ab7b95" />
 
-## Survey pages
+## Survey Pages
 
-These wireframes are survey questions which the user can answer so the site can perform calculations to find the most relevant card for the user. On each question the user enters info and then clicks the next button to go to the next question. They also can press the previous button to edit their answer for the last question as their information is saved. After question 7 the user can submit the survey and see their responses along with a way to edit them. This information is saved so when the user goes back to the survey URL they are presented with this page. The user can see their card recommendations from their answers or take another survey from scratch if they please. Pressing see recommendations button takes the user to the card catalog with the relevant filters applied for their answers.
+These wireframes show survey questions that users can answer so the site can perform calculations to find the most relevant card(s) for them. On each question, users enter their information and click the "Next" button to go to the next question. They also can press the "Previous" button to edit their answer to the last question, as their responses are saved. After question 7, users can submit the survey and see their responses, along with an option to edit them. This information is saved, so when users return to the survey URL, they are presented with this page. Users can see their card recommendations based on their answers or take another survey from scratch. Clicking the "See Recommendations" button takes users to the card catalog with the relevant filters applied based on their answers.
 
 <img width="720" height="512" alt="Survey page 01" src="https://github.com/user-attachments/assets/a870fa82-4f44-4cc0-8e20-ab9d261c9c54" />
 <img width="720" height="512" alt="Survey page 02" src="https://github.com/user-attachments/assets/dac55c40-e47f-43cd-b08d-81c96b40c817" />
@@ -19,74 +19,74 @@ These wireframes are survey questions which the user can answer so the site can 
 <img width="720" height="512" alt="Survey page 07" src="https://github.com/user-attachments/assets/a9582f1a-2186-4b44-9615-cdfc422daea2" />
 <img width="720" height="512" alt="Survey results" src="https://github.com/user-attachments/assets/22f08480-c82d-4a1f-a60e-396058912f54" />
 
-## Card catalog page
+## Card Catalog Page
 
-On this page users are presented with many cards that they can look at. Each card has a link to the provider, and image of the card, and information about the card. On each card there are buttons to add them to the bookmarks, owned, or compare page. The card filters can be removed by pressing the X near the top of the page and added by clicking the filter by dropdown button. Users can also search for cards directly in the search bar by entering the name or issuer of the card. Clicking the "missing a card?" link at the bottom takes users to the manual card entry page. Clicking the "click here to compare cards" takes the user to the compare cards page. Based on user feedback, we added images of each card, a read more icon to show more information about the card, and the link to relevant site for that card.
+On this page, users are presented a variety of cards to browse through. Each card has a link to its provider, an image of the card, and information about the card. Each card also has buttons that allow users to add it to their bookmarked cards page, owned cards page, or compare cards page. Card filters can be removed by clicking the "X" near the top of the page or added by clicking the "Filter by" dropdown button. Users can also search for cards directly in the search bar by entering the name or issuer of the card. Clicking the "Missing a card?" link at the bottom takes users to the manual card entry page. Clicking the "Click here to compare cards" link takes users to the compare cards page. Based on user feedback, we added images of each card, a "Read more" icon to show more information about each card, and a link to each card provider's website.
 
 <img width="720" height="512" alt="Catalog page" src="https://github.com/user-attachments/assets/be41da6c-7d63-4522-89a8-5c00c1a06904" />
 
-## Bookmarked cards page
+## Bookmarked Cards Page
 
-This page saves cards users bookmark. It provides the same compare functionality as the catalog page.
+This page shows users' saved cards. It provides the same compare functionality as the catalog page.
 
 <img width="720" height="512" alt="Bookmarks Page" src="https://github.com/user-attachments/assets/9354efa1-e652-46aa-8759-2c99213b7eb8" />
 
-## Owned cards page
+## Owned Cards Page
 
-This page specifically intended to keep track of the cards the user already owns, but functionally is the exact same as the bookmarked cards page.
+This page is specifically intended to keep track of the cards users already own, but functions the exact same as the bookmarked cards page.
 
 <img width="720" height="512" alt="Current cards page" src="https://github.com/user-attachments/assets/6f820b81-cc4d-4d5c-a06c-2c83b8f387f4" />
 
-## Compare cards page
+## Compare Cards Page
 
-This page presents the user with lots of information about the cards the added for comparison. It allows users to remove cards from comparison by pressing the square X button near the card name. 
+This page presents users with detailed information about the cards they have added for comparison. It allows users to remove cards from comparison by clicking the square "X" button near the card name. 
 
 <img width="720" height="512" alt="Compare cards page" src="https://github.com/user-attachments/assets/090fe19c-60ff-4f65-8cba-9a64acda05e0" />
 
-## Dashboard page
+## Dashboard Page
 
-This page shows the best cards in each category for the user, along with an estimated savings based on their monthly spending. If the user has no cards in a category, the "Browse Cards?" button appears, which redirects to the catalog page with a filter applied for cards under that category.
+This page shows the recommended card(s) users should use in each category, along with an estimated annual savings based on their monthly spending. If a user has no cards in a category, the "Browse Cards?" button appears, which redirects them to the catalog page with a filter applied for cards in that category.
 
 <img width="720" height="512" alt="Dashboard page" src="https://github.com/user-attachments/assets/94b6d188-e72d-4449-ac90-08b4d7de5b41" />
 
-## Manual card entry page
+## Manual Card Entry Page
 
-This page allows users to enter a specific card if that card is not visible on the catalog. Admins then must approve that card entry on the admin approve card entry page.
+This page allows users to enter a specific card if that card is not visible in the catalog. Admins then must approve that card entry on the admin approve card entry page.
 
 <img width="720" height="512" alt="Manual card entry" src="https://github.com/user-attachments/assets/4472e9be-3357-43b3-83b3-49e5501afbd4" />
 
-## Admin approve card entry page
+## Admin Approval Page
 
-This page is only accessible by site admins and allows admins to review cards to potentially be added to the catalog. The edit icon allows admins to add or remove information from the card, such as its relevant categories and the rewards the card provides.
+This page is only accessible to site admins and allows them to review cards that may be added to the catalog. The edit icon allows admins to add or remove information about a card, such as its relevant categories and the rewards it provides.
 
 <img width="720" height="512" alt="Admin card review" src="https://github.com/user-attachments/assets/fd36a035-911a-408a-9216-e3cefbd2da15" />
 
-## Credit card FAQs page
+## Credit Card FAQs Page
 
-This page only contains text and provides the user with information someone unfamiliar credit cards would need to know to make an informed decision about getting one.
+This page contains text providing users unfamiliar with credit cards the necessary information to make an informed decision about getting one.
 
 <img width="720" height="512" alt="Learn More page" src="https://github.com/user-attachments/assets/0d11bc10-4878-4072-9c07-52b1af682a72" />
 
-## Legal info page
+## Legal Info Page
 
-This page only contains text and provides the user with legal information about the site such as our sponsors.
+This page contains text providing users with legal information about the site, such as information about our sponsors.
 
 <img width="720" height="512" alt="Legal info page" src="https://github.com/user-attachments/assets/76b4adbf-e012-413b-b4ce-1a9808532953" />
 
-## Log in page
+## Log In Page
 
-Here, users can log into their account. They can reach this page if they are not signed in yet. Instead of a profile picture on the navbar it will say "Log in". On the log in page, if users don't have an account they must press the sign up button to get taken to the sign up page. If they enter the right password and username and press log in they will get signed in to their account.
+Here, users can log into their accounts. They can reach this page if they are not signed in yet. Instead of a profile picture on the navbar, there will be a "Log in" button. On the log in page, users who don't have an account must press the sign-up button to be taken to the sign-up page. If they enter the correct username and password and click the "Log in" button, they will be signed in to their account.
 
 <img width="720" height="512" alt="Login Page" src="https://github.com/user-attachments/assets/e12fdafd-c360-47f4-a406-e035bc6be16a" />
 
-## Sign up page
+## Sign Up Page
 
-Here, users can create an account. As long as their username and email are unique and their password is atleas 8 characters and 1 number they will successfully create an account and they can now log into it on the log in page.
+Here, users can create an account. As long as their username and email address are unique and their password contains at least eight characters and one number, they can successfully create an account and log in through the log in page.
 
 <img width="720" height="512" alt="Sign up Page" src="https://github.com/user-attachments/assets/17910678-2e95-44e2-bd21-fe73f419f340" />
 
-## Account details page
+## Account Details Page
 
-This page allows users to change their account name, email address, and profile photo by clicking the underlined text. There is also a dropdown when users click on the profile icon that allows them to access this page, the owned cards page, the bookmarked cards page, the dashboard, and to sign out of their account.
+This page allows users to change their account name, email address, and profile photo by clicking the underlined text. There is also a dropdown menu that appears when users click on the profile icon. It allows them to access this page, the owned cards page, the bookmarked cards page, the dashboard, and to sign out of their account.
 
 <img width="720" height="512" alt="Account details page" src="https://github.com/user-attachments/assets/b080f7e0-29b4-4cdd-ad86-c792406104c9" />
