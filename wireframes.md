@@ -15,6 +15,34 @@ Wireframes go here along with explanations if needed and how they connect if nee
 <img width="720" height="512" alt="Survey page 07" src="https://github.com/user-attachments/assets/a9582f1a-2186-4b44-9615-cdfc422daea2" />
 <img width="720" height="512" alt="Survey results" src="https://github.com/user-attachments/assets/22f08480-c82d-4a1f-a60e-396058912f54" />
 
+## Card catalog page
+
+<img width="720" height="512" alt="Catalog page" src="https://github.com/user-attachments/assets/be41da6c-7d63-4522-89a8-5c00c1a06904" />
+
+## Bookmarked cards page
+
+<img width="720" height="512" alt="Bookmarks Page" src="https://github.com/user-attachments/assets/9354efa1-e652-46aa-8759-2c99213b7eb8" />
+
+## Owned cards page
+
+<img width="720" height="512" alt="Current cards page" src="https://github.com/user-attachments/assets/6f820b81-cc4d-4d5c-a06c-2c83b8f387f4" />
+
+## Compare cards page
+
+<img width="720" height="512" alt="Compare cards page" src="https://github.com/user-attachments/assets/090fe19c-60ff-4f65-8cba-9a64acda05e0" />
+
+## Dashboard page
+
+<img width="720" height="512" alt="Dashboard page" src="https://github.com/user-attachments/assets/94b6d188-e72d-4449-ac90-08b4d7de5b41" />
+
+## Manual card entry page
+
+<img width="720" height="512" alt="Manual card entry" src="https://github.com/user-attachments/assets/4472e9be-3357-43b3-83b3-49e5501afbd4" />
+
+## Admin approve card entry page
+
+<img width="720" height="512" alt="Admin card review" src="https://github.com/user-attachments/assets/fd36a035-911a-408a-9216-e3cefbd2da15" />
+
 ## Credit card FAQs page
 
 <img width="720" height="512" alt="Learn More page" src="https://github.com/user-attachments/assets/0d11bc10-4878-4072-9c07-52b1af682a72" />
