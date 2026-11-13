@@ -2,9 +2,13 @@ Below is each wireframe for every page of our website.
 
 ## Homepage
 
+This wireframe shows our homepage is is the first thing users see when going to our base website URL. Here, and also on every other page, users can use the navbar to navigate to other parts of the site such as the survey page and the card catalog. On the navbar users can also click on the profile icon to open a dropdown with account related information and links. The buttons under popular categories take you to the card catalog page with that category selected as a filter. The survey button takes you to the survey page, and the catalog button takes you to the card catalog page. Finally the learn more about cards link takes you to the Credit card FAQs page.
+
 <img width="720" height="512" alt="Home Page" src="https://github.com/user-attachments/assets/da846f80-59fd-46c3-9dfa-9c6cb0ab7b95" />
 
 ## Survey pages
+
+These wireframes
 
 <img width="720" height="512" alt="Survey page 01" src="https://github.com/user-attachments/assets/a870fa82-4f44-4cc0-8e20-ab9d261c9c54" />
 <img width="720" height="512" alt="Survey page 02" src="https://github.com/user-attachments/assets/dac55c40-e47f-43cd-b08d-81c96b40c817" />
