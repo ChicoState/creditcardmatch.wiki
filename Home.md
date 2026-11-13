@@ -50,7 +50,6 @@ CreditCardMatch aims to simplify the credit card selection process by helping us
 
 - **Moving Forward**:
 	- Refine navigation to simplify movement between pages so that user knows how to get where they intend to go
-		- e.g., links to card issuer websites, bookmarked cards
 	- Add relevant card details throughout the recommendation process
 		- e.g., specify airlines for cards with travel rewards
 	- Improve the card catalog with imagery and expandable summaries
