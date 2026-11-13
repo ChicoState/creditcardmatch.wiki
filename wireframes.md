@@ -87,4 +87,6 @@ Here, users can create an account. As long as their username and email are uniqu
 
 ## Account details page
 
+This page allows users to change their account name, email address, and profile photo by clicking the underlined text. There is also a dropdown when users click on the profile icon that allows them to access this page, the owned cards page, the bookmarked cards page, the dashboard, and to sign out of their account.
+
 <img width="720" height="512" alt="Account details page" src="https://github.com/user-attachments/assets/b080f7e0-29b4-4cdd-ad86-c792406104c9" />
