@@ -45,7 +45,7 @@ This page presents the user with lots of information about the cards the added f
 
 ## Dashboard page
 
-This page shows the best cards in each category for the user, along with an estimated savings based on their monthly spending.
+This page shows the best cards in each category for the user, along with an estimated savings based on their monthly spending. If the user has no cards in a category, the "Browse?" button appears, which redirects to the catalog page with a filter applied for cards under that category.
 
 <img width="720" height="512" alt="Dashboard page" src="https://github.com/user-attachments/assets/94b6d188-e72d-4449-ac90-08b4d7de5b41" />
 
