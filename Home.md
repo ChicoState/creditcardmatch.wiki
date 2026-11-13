@@ -4,9 +4,9 @@ Getting a credit card is an important financial decision for almost every Americ
 
 ## UX Team Members
 
-* **[Alexander Stevens](https://github.com/astev423/ux-astev423)** - Contributed to: Competitive Analysis, Personas and Scenarios, Heuristic Evaluation, Divergent Sketch, Design Convergence, Wireframes, Report (Wrote the introduction and methods sections for phase 1 and 2).
-* **[Rafael Wenslaff](https://github.com/rawenslaff/ux-rawenslaff)** - Contributed to: Competitive Analysis, Personas and Scenarios, Heuristic Evaluation, Divergent Sketch, Design Convergence, Wireframes, Report (Wrote the executive summary and caveat sections for phase 1 and 2).
-* **[Luke Maloney](https://github.com/lukemaloney03/ux-lukemaloney03)** - Contributed to: Competitive Analysis, Personas and Scenarios, Heuristic Evaluation, Divergent Sketch, Design Convergence, Wireframes, Report (Wrote the findings and conclusion sections for phase 1 and 2).
+* **[Alexander Stevens](https://github.com/astev423/ux-astev423)** - Contributed to: Competitive Analysis, Personas and Scenarios, Heuristic Evaluation, Divergent Sketch, Design Convergence, Wireframes, Report (Wrote the introduction and methods sections for phases I and II).
+* **[Rafael Wenslaff](https://github.com/rawenslaff/ux-rawenslaff)** - Contributed to: Competitive Analysis, Personas and Scenarios, Heuristic Evaluation, Divergent Sketch, Design Convergence, Wireframes, Report (Wrote the executive summary and caveat sections for phases I and II).
+* **[Luke Maloney](https://github.com/lukemaloney03/ux-lukemaloney03)** - Contributed to: Competitive Analysis, Personas and Scenarios, Heuristic Evaluation, Divergent Sketch, Design Convergence, Wireframes, Report (Wrote the findings and conclusion sections for phases I and II).
 
 # User-Centered Design Artifacts
 
@@ -40,7 +40,24 @@ Getting a credit card is an important financial decision for almost every Americ
 
 **Executive Summary**
 
-!!!Put phase II Executive Summary here!!!
+CreditCardMatch aims to simplify the credit card selection process by helping users find cards that align with their lifestyles and financial goals. 
+
+Methods:
+- Cognitive walkthroughs
+- Informal feedback
+
+Insights:
+- Our wireframes provide a good foundation of the website, but some features are still missing/unclear
+	- Users need clearer guidance on website navigation
+	- Users require more information to confidently evaluate credit card recommendations
+- Credit card catalog page is not easy to scan and is too text-heavy; not visually-engaging
+
+Moving Foward:
+- Refine navigation to simplify movement between pages so that user knows how to get where they intend to go
+	- e.g., links to card issuer websites, bookmarked cards
+- Add relevant card details throughout the recommendation process
+	- e.g., specify airlines for cards with travel rewards
+- Improve the card catalog with imagery and expandable summaries
 
 [Full phase II report](phaseII/)
 
