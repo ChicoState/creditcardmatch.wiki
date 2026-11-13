@@ -21,19 +21,25 @@ These wireframes are survey questions which the user can answer so the site can 
 
 ## Card catalog page
 
-On this page users are presented with many cards that they can look at. Each card has a link to the provider, and image of the card, and information about the card. On each card there are buttons to add them to the bookmarks, owned, or compare page. The card filters can be removed by pressing the X near the top of the page and added by clicking the filter by dropdown button. Users can also search for cards directly in the search bar by entering the name or issuer of the card. Clicking the "missing a card?" link at the bottom takes users to the manual card entry page.
+On this page users are presented with many cards that they can look at. Each card has a link to the provider, and image of the card, and information about the card. On each card there are buttons to add them to the bookmarks, owned, or compare page. The card filters can be removed by pressing the X near the top of the page and added by clicking the filter by dropdown button. Users can also search for cards directly in the search bar by entering the name or issuer of the card. Clicking the "missing a card?" link at the bottom takes users to the manual card entry page. Clicking the "click here to compare cards" takes the user to the compare cards page.
 
 <img width="720" height="512" alt="Catalog page" src="https://github.com/user-attachments/assets/be41da6c-7d63-4522-89a8-5c00c1a06904" />
 
 ## Bookmarked cards page
 
+This page saves cards users bookmark. It provides the same compare functionality as the catalog page.
+
 <img width="720" height="512" alt="Bookmarks Page" src="https://github.com/user-attachments/assets/9354efa1-e652-46aa-8759-2c99213b7eb8" />
 
 ## Owned cards page
 
+This page specifically intended to keep track of the cards the user already owns, but functionally is the exact same as the bookmarked cards page.
+
 <img width="720" height="512" alt="Current cards page" src="https://github.com/user-attachments/assets/6f820b81-cc4d-4d5c-a06c-2c83b8f387f4" />
 
 ## Compare cards page
+
+This page presents the user with lots of information about the cards the added for comparison. It allows users to remove cards from comparison by pressing the square X button near the card name. 
 
 <img width="720" height="512" alt="Compare cards page" src="https://github.com/user-attachments/assets/090fe19c-60ff-4f65-8cba-9a64acda05e0" />
 
