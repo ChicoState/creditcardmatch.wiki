@@ -4,7 +4,7 @@ Getting a credit card is an important financial decision for almost every Americ
 
 ## UX Team Members
 
-* **[Alexander Stevens](https://github.com/astev423/ux-astev423)** - Contributed to: Competitive Analysis, Personas and Scenarios, Heuristic Evaluation, Divergent Sketch, Design Convergence, Wireframes, Report (Wrote the introduction and methods sections for phases I and II).
+* **[Alexander Stevens](https://github.com/astev423/ux-astev423)** - Contributed to: Competitive Analysis, Personas and Scenarios, Heuristic Evaluation, Divergent Sketch, Design Convergence, Wireframes, Prototype, preparing for and conducting the Usability Test, Report (Wrote the introduction and methods sections for phases I, II, and III).
 * **[Rafael Wenslaff](https://github.com/rawenslaff/ux-rawenslaff)** - Contributed to: Competitive Analysis, Personas and Scenarios, Heuristic Evaluation, Divergent Sketch, Design Convergence, Wireframes, Report (Wrote the executive summary and caveat sections for phases I and II).
 * **[Luke Maloney](https://github.com/lukemaloney03/ux-lukemaloney03)** - Contributed to: Competitive Analysis, Personas and Scenarios, Heuristic Evaluation, Divergent Sketch, Design Convergence, Wireframes, Report (Wrote the findings and conclusion sections for phases I and II).
 
