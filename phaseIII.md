@@ -6,7 +6,6 @@ The goal of our product, CreditCardMatch, is to help users become more informed 
 
 ## Methods
 
-[Here is our protocol.](https://github.com/user-attachments/files/36271485/Draft.Protocol.-.CreditCardMatch.pdf)
 
 
 ## Findings 
