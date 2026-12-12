@@ -6,7 +6,8 @@ Lorem ipsum
 
 ## Methods
 
-Lorem ipsum  
+[Here is our protocol.](https://github.com/user-attachments/files/36271485/Draft.Protocol.-.CreditCardMatch.pdf)
+
 
 ## Findings 
 
