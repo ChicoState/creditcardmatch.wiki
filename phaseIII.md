@@ -14,9 +14,11 @@ We then ask the user to perform 9 different tasks. During each task we leave roo
 
 In our first task we aim to...
 
-We filled out an IRB form for the study and created an [informed consent form](https://github.com/user-attachments/files/36271969/CreditCardMatch.Consent.Form.pdf) to hand to participants before performing the study on them. 
+After designing this protocol we filled out an IRB form for the study and created an [informed consent form](https://github.com/user-attachments/files/36271969/CreditCardMatch.Consent.Form.pdf) to give participants before performing the study on them. 
 
-To perform our study, 6 students at CSU Chico volunteed for our usability test... describe how it went here
+To refine any problems within our study, we first conducted a pilot usability test. describe how it went here...
+
+To perform our study, 6 students at CSU Chico volunteed for our usability test (n=6). describe how it went here...
 
 ## Findings 
 
