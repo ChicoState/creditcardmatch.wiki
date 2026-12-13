@@ -6,7 +6,7 @@ The goal of our product, CreditCardMatch, is to help users become more informed 
 
 ## Methods
 
-Before starting our usability test we first [finalized our prototype](https://github.com/ChicoState/creditcardmatch/wiki/prototype) using information received from previous phases and made our prototype interactable. We then [finished our protocol](https://github.com/user-attachments/files/36272118/Usability.Test.Protocol.-.CreditCardMatch.pdf), which serves as the script for the usability test, using the draft protocol we made from phase 2. We designed this protocol in a formative way and wanted participants to think aloud to help identify usability problems within our prototype. 
+Before starting our usability test we first [finalized our prototype](https://github.com/ChicoState/creditcardmatch/wiki/prototype) using information received from previous phases and made our prototype interactable. We then [finished our protocol](https://github.com/user-attachments/files/36272118/Usability.Test.Protocol.-.CreditCardMatch.pdf), which serves as the blueprint for the usability test, using the draft protocol we made from phase 2. We designed this protocol in a formative way and wanted participants to think aloud to help identify usability problems within our prototype. 
 
 The first section of our protocol was the introduction, where we aim to introduce participant to the the tasks they will perform. We remind the participant this is not a test of them to reduce the pressure they might feel while we examine them. We also ask a few background questions on credit cards to examine if people with different levels of credit card knowledge interact with our site differently.
 
