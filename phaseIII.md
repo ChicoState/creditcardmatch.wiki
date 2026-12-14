@@ -22,12 +22,28 @@ Finally, we began our official usability test on 6 different student volunteers 
 
 ## Findings 
 
-Lorem ipsum 
+During our usability test, the participants (n=6) completed 51 of the 54 assigned tasks for an overall completion rate of 94.4%. Their average satisfaction rating was 4.65 out of 5, and their average ease of use rating was 4.83 out of 5. Four participants currently had a credit card, while two did not. Both groups completed 94.4% of their tasks, and their average ratings were similar, so we did not observe a clear difference based on whether participants already had a credit card. We recorded the complete anonymized responses in our [data collection spreadsheet](https://docs.google.com/spreadsheets/u/3/d/1faoYqfT7HZJpXKhq60QpB2WtAbP6H_oLI-Yzvsv8RXY/edit?gid=0#gid=0).
+
+| Task | Completion | Average Satisfaction | Average Ease of Use |
+| --- | --- | --- | --- |
+| 1. Complete the card recommendation survey | 5/6 | 4.83 | 5.00 |
+| 2. Learn about credit cards | 5/6 | 4.67 | 5.00 |
+| 3. Find cards with travel benefits | 6/6 | 4.67 | 5.00 |
+| 4. Bookmark cards and view bookmarks | 6/6 | 4.83 | 5.00 |
+| 5. Find cards with no annual fee, cashback, and gas benefits | 5/6 | 4.33 | 4.33 |
+| 6. Compare the features of two cards | 6/6 | 5.00 | 5.00 |
+| 7. Suggest adding a missing card | 6/6 | 4.50 | 4.83 |
+| 8. Mark cards as owned and view owned cards | 6/6 | 4.50 | 4.33 |
+| 9. Change the account password | 6/6 | 4.50 | 5.00 |
+
+Task 6, which asked participants to compare the features of two cards, produced our strongest results. All six participants completed the task and gave it average satisfaction and ease of use ratings of 5. Participants described the comparison buttons as obvious and the information as organized. Participants frequently described the website as clean and easy to navigate. They also liked the recommendation survey and the way buttons and icons changed after they made a selection. Every participant said they would use the website again, and all six gave positive feedback about its overall appearance.
+
+Participants had the most difficulty with Task 5, which asked them to find cards that offered no annual fee, cashback, and gas benefits. One participant could not complete the task because they could not find a way to filter for all three card features. During Task 3, two participants wanted clearer confirmation after applying the travel filter. During Tasks 4 and 8, several participants had trouble because the sign in screens did not always work as expected. Task 8 revealed another problem, as two participants found the owned card controls too small or confused them with bookmarks. During Task 7, three participants either nearly missed the missing card link or looked somewhere else first. Feedback from Tasks 1, 3, and 5 also showed that three participants wanted more specific card benefits or clearer explanations of credit card terms. Overall, participants had the most trouble when controls were difficult to notice, their purpose was misunderstood, or they did not clearly confirm an action. They also needed more specific explanations of card benefits and terms to decide whether a card met their needs.
 
 ## Conclusions
 
-Lorem ipsum 
+The test results support keeping the website's overall layout, recommendation survey, and the way buttons and icons confirm a selection. Every participant completed the card comparison and rated it 5 for both satisfaction and ease of use, showing that its current layout and flow work well. Since two participants wanted clearer feedback after using filters, the catalog should show a confirmation message after users apply one. Because three participants struggled to find the missing card link, it should appear higher on the catalog page. Two participants said that the owned card control was too small, so it should be larger and easier to notice. Requests for more specific card benefits and clearer term explanations show that each card listing should name its rewards and benefits and define unfamiliar terms.
 
-# Caveats 
+# Caveats
 
-Lorem ipsum 
+Lorem ipsum
