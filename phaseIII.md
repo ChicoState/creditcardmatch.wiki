@@ -14,17 +14,17 @@ We then asked the user to perform 9 different tasks. Under each written task, we
 
 1. For the first task, we aimed to see if the participant could find out how to access the survey for receiving card recommendations. One of the main use cases of our site is finding card recommendations, so we wanted to make sure users can immediately find the survey page for receiving those recommendations. 
 
-2. In task two, we aimed to examine how people navigate our website. Navigating to different pages is a huge part of most websites, so we wanted to make sure our experience was as smooth as possible for users. Through this task, we could view how users scan through the website layout and which parts of the website users first choose to go to. 
+2. In task two, we aimed to examine how people navigate our website. Navigating to different pages is a huge part of most websites, so we wanted to make sure our experience was as smooth as possible for users. Through this task, we could view how participants scan through the website layout and which parts of the website participants first choose to go to. 
 
-3. In our third task, we wanted to see if users could filter for different kinds of cards. Filtering for different cards is also a major use case of our site, so we wanted to ensure this experience was easy for all users. 
+3. In our third task, we wanted to see if participants could filter for different kinds of cards. Filtering for different cards is also a major use case of our site, so we wanted to ensure this experience was easy for all participants. 
 
 4. We asked participants to perform the fourth task as users need some way to track which cards they are interested in as there are many different cards visible in the catalog. 
 
-5. Task 5 helped ensure users can filter out different cards in a more advanced fashion and use the search effectively. 
+5. Task 5 helped ensure participants could filter out different cards in a more advanced fashion and use the search effectively. 
 
-6. Users might find two cards they are interested in and want an easy way to compare them, so we created task 6 to determine if users can easily accomplish this. 
+6. Users might find two cards they are interested in and want an easy way to compare them, so we created task 6 to determine if participants could easily accomplish this. 
 
-7. Users may also want to add a card to the catalog, so we wrote task 7 to ensure users can effectively do that. 
+7. Users may also want to add a card to the catalog, so we wrote task 7 to ensure participants can effectively do that. 
 
 8. Task 8 aimed to make sure the action of marking cards that users already own is straightforward, as users might already own several cards shown to them and want to treat them differently from other cards. 
 
