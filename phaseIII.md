@@ -42,7 +42,7 @@ During our usability test, the participants (n=6) completed 51 of the 54 assigne
 
 | Task | Completion | Average Satisfaction | Average Ease of Use |
 | --- | --- | --- | --- |
-| 1. Complete the card recommendation survey | 5/6 | (M=4.83, sd=0.41) | (M=5.00, sd=0) |
+| 1. Complete the card recommendation survey | 5/6 | (M=4.83, sd=0.41) | (M=5.00, sd=0.0) |
 | 2. Learn about credit cards | 5/6 | (M=4.67, sd=0.52) | (M=5.00, sd=0.0) |
 | 3. Find cards with travel benefits | 6/6 | (M=4.67, sd=0.52) | (M=5.00, sd=0.0) |
 | 4. Bookmark cards and view bookmarks | 6/6 | (M=4.83, sd=0.41) | (M=5.00, sd=0.0) |
