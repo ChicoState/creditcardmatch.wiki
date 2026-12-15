@@ -42,15 +42,15 @@ During our usability test, the participants (n=6) completed 51 of the 54 assigne
 
 | Task | Completion | Average Satisfaction | Average Ease of Use |
 | --- | --- | --- | --- |
-| 1. Complete the card recommendation survey | 5/6 | 4.83 (sd=0.41) | 5.00 (sd=0) |
-| 2. Learn about credit cards | 5/6 | 4.67 (sd=0.52) | 5.00 (sd=0.0) |
-| 3. Find cards with travel benefits | 6/6 | 4.67 (sd=0.52) | 5.00 (sd=0.0) |
-| 4. Bookmark cards and view bookmarks | 6/6 | 4.83 (sd=0.41) | 5.00 (sd=0.0) |
-| 5. Find cards with no annual fee, cashback, and gas benefits | 5/6 | 4.33 (sd=1.0) | 4.33 (sd=0.82) |
-| 6. Compare the features of two cards | 6/6 | 5.00 (sd=0.0) | 5.00 (sd=0.0) |
-| 7. Suggest adding a missing card | 6/6 | 4.50 (sd=0.55) | 4.83 (sd=0.41) |
-| 8. Mark cards as owned and view owned cards | 6/6 | 4.50 (sd=0.55) | 4.33 (sd=0.82) |
-| 9. Change the account password | 6/6 | 4.50 (sd=0.55) | 5.00 (sd=0.0) |
+| 1. Complete the card recommendation survey | 5/6 | (M=4.83, sd=0.41) | (M=5.00, sd=0) |
+| 2. Learn about credit cards | 5/6 | (M=4.67, sd=0.52) | (M=5.00, sd=0.0) |
+| 3. Find cards with travel benefits | 6/6 | (M=4.67, sd=0.52) | (M=5.00, sd=0.0) |
+| 4. Bookmark cards and view bookmarks | 6/6 | (M=4.83, sd=0.41) | (M=5.00, sd=0.0) |
+| 5. Find cards with no annual fee, cashback, and gas benefits | 5/6 | (M=4.33, sd=1.0) | (M=4.33, sd=0.82) |
+| 6. Compare the features of two cards | 6/6 | (M=5.00, sd=0.0) | (M=5.00, sd=0.0) |
+| 7. Suggest adding a missing card | 6/6 | (M=4.50, sd=0.55) | (M=4.83, sd=0.41) |
+| 8. Mark cards as owned and view owned cards | 6/6 | (M=4.50, sd=0.55) | (M=4.33, sd=0.82) |
+| 9. Change the account password | 6/6 | (M=4.50, sd=0.55) | (M=5.00, sd=0.0) |
 
 Task 6, which asked participants to compare the features of two cards, produced our strongest results. All six participants completed the task and gave it average satisfaction and ease of use ratings of 5. Participants described the comparison buttons as obvious and the information as organized. Participants frequently described the website as clean and easy to navigate. They also liked the recommendation survey and the way buttons and icons changed after they made a selection. Every participant said they would use the website again, and all six gave positive feedback about its overall appearance.
 
