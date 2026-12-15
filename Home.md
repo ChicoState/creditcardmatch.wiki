@@ -63,15 +63,15 @@ CreditCardMatch aims to simplify the credit card selection process by helping us
 CreditCardMatch aims to help users become more informed about credit cards and find cards that align with their lifestyles and financial goals.
 
 - **Insights**:
-    - Participants successfully completed 94.4% of assigned tasks, with an average satisfaction rating of 4.65/5 and an average ease of use rating of 4.83/5.  
-    - Users generally found the website clean, easy to navigate, and visually appealing.
-    - Some features were difficult to notice or understand, including advanced filters, owned card controls, and the link for suggesting missing cards.
-    - Users wanted more specific information about card benefits and clearer explanations of unfamiliar credit card terms.
+    - Participants successfully completed 94.4% of assigned tasks, with an average satisfaction rating of 4.65/5 and an average ease of use rating of 4.83/5
+    - Users generally found the website clean, easy to navigate, and visually appealing
+    - Some features were difficult to notice or understand, including advanced filters, owned card controls, and the link for suggesting missing cards
+    - Users wanted more specific information about card benefits and clearer explanations of unfamiliar credit card terms
         
 - **Moving Forward**:
-    - Improve the visibility and feedback of interactive controls so users understand when actions have been performed.
-    - Make filtering, owned card controls, and the missing card suggestion link easier to find and use.
-    - Provide more specific descriptions of card benefits and explain unfamiliar credit card terminology.
-    - Further test the website with a fully functional catalog containing a larger selection of credit cards.
+    - Improve the visibility and feedback of interactive controls so users understand when actions have been performed
+    - Make filtering, owned card controls, and the missing card suggestion link easier to find and use
+    - Provide more specific descriptions of card benefits and explain unfamiliar credit card terminology
+    - Further test the website with a fully functional catalog containing a larger selection of credit cards
 
 [Full phase III report](phaseIII/)
